@@ -1,4 +1,4 @@
-# slack
+# slack(docker-compose.yml file)
 services:
   notifier:
     build: .
